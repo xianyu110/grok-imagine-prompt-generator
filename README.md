@@ -21,6 +21,7 @@ This page gives users copy-ready Grok Imagine prompt structures. It focuses on p
 The primary CTA points users to:
 
 - https://trygrokai.asia/list/
+- Related GPT-style image workflow: https://gptimage2.asia/
 
 ## SEO Targets
 
